@@ -1,7 +1,7 @@
-## Primary Purpose
+# Primary Purpose
 This application should be a nice and clean way to date an unknown map at hand by guiding the user with question about it.
 
-## Features of 1st Release
+# Features of 1st Release
 1. **Pages with questions about the map**
 a. Linear process of questions in most efficient way  
 b. Back button should be included  
