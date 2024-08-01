@@ -1,6 +1,10 @@
 # Primary Purpose
 This application should be a nice and clean way to date an unknown map at hand by guiding the user with question about it.
 
+# Technical idea
+The technical idea is to somehow use arc consistency algorithms to determine the year. In the beginning the already explored road map of [xkcd](https://xkcd.com/1688/) should be entertained.
+Later thousands of features for each country should exist and depending on the answer the next question will be asked with some answers already crossed out because the current time span is already not in the answers time span.
+
 # Features of 1st Release
 1. **Pages with questions about the map**
 a. Linear process of questions in most efficient way  
